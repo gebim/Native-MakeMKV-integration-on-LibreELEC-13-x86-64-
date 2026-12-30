@@ -16,7 +16,7 @@ This repository contains documentation only. Obtain the source archives and prop
 
 ## Prerequisites
 
-- An Ubuntu x86-64 build host with internet access and permission to install packages.
+- An Ubuntu x86-64 build host. Tested on 26.10.
 - A LibreELEC system with SSH enabled and a connected Blu-ray drive.
 - A Blu-ray disc for testing. Choose one with a known BD-J menu to test Java support.
 - Install the JRE Zulu add-on on LibreELEC. It is available under Program add-ons in the official LibreELEC add-ons repository.
